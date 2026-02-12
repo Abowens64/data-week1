@@ -1,0 +1,37 @@
+[
+  {
+    "name": "McKee Business and Technology Building",
+    "department": "Department of Business Administration",
+    "location": "Southwest side of campus, near the main entrance off Adventist Blvd",
+    "hours": "Mon–Thurs 8 AM–5 PM, Fri 8 AM–12 PM",
+    "contact": "(256) 726-7070"
+  },
+  {
+    "name": "Burrell Hall",
+    "department": "Department of Communication",
+    "location": "Central campus, adjacent to the Moran Hall building",
+    "hours": "Mon–Thurs 8 AM–5 PM, Fri 8 AM–12 PM",
+    "contact": "(256) 726-7184"
+  },
+  {
+    "name": "Moseley Complex",
+    "department": "Department of Religion and Theology",
+    "location": "North side of campus, located near Oakwood University Church",
+    "hours": "Mon–Thurs 8 AM–5 PM, Fri 8 AM–12 PM",
+    "contact": "(256) 726-7418"
+  },
+  {
+    "name": "Bradford-Cleveland-Brooks Leadership Center",
+    "department": "Department of Religion and Theology",
+    "location": "North end of campus, building right besides mckee business and technology building",
+    "hours": "Mon–Thurs 8 AM–5 PM, Fri 8 AM–12 PM",
+    "contact": "1-888-430-2229"
+  },
+  {
+    "name": "E. A. Cooper Science Complex",
+    "department": "Mathematics, Computer Science, and Natural Sciences",
+    "location": "East side of campus, across from the parking lot of Blake Center",
+    "hours": "Mon–Thurs 8 AM–5 PM, Fri 8 AM–12 PM",
+    "contact": "(256) 726-7000"
+  }
+]
